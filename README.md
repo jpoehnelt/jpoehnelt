@@ -30,7 +30,7 @@ See my [jpoehnelt-bot](https://github.com/jpoehnelt-bot) GitHub profile.
 
 ## Blog
 
-- [Triaging Gmail with Claude Subagents](https://justin.poehnelt.com/posts/triage-gmail-with-subagents/)
+- [Triaging Gmail with Subagents](https://justin.poehnelt.com/posts/triage-gmail-with-subagents/)
 - [Your App Should Ship an MCP Server](https://justin.poehnelt.com/posts/ship-mcp-server-native-app/)
 - [The MCP Abstraction Tax](https://justin.poehnelt.com/posts/mcp-abstraction-tax/)
 - [You Need to Rewrite Your CLI for AI Agents](https://justin.poehnelt.com/posts/rewrite-your-cli-for-ai-agents/)
